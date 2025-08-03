@@ -1,0 +1,19 @@
+# Python ile ilgili dosyalar
+*.pyc
+__pycache__/
+.Python
+.env/                 # Sanal ortam klasörünüz (eğer adı 'env' ise)
+venv/                # Diğer yaygın sanal ortam adı
+.env                 # Hassas bilgiler içeren .env dosyası
+*.egg-info/
+*.ipynb_checkpoints/ # Jupyter Notebook checkpoint dosyaları
+dist/
+build/
+
+# IDE ile ilgili dosyalar (örneğin VS Code)
+.vscode/
+.idea/
+
+# İşletim sistemi dosyaları
+.DS_Store            # macOS
+Thumbs.db            # Windows
